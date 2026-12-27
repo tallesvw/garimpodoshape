@@ -31,17 +31,13 @@ fbq('track','PageView');
 <section>
 <h1>Ofertas fitness <span>direto no seu WhatsApp</span></h1>
 <p>Suplementos, tênis, roupas, equipamentos e acessórios selecionados para o seu treino.</p>
-<small>Toque no botão para entrar no grupo.</small>
+<small>Toque no botão e, no WhatsApp, confirme em "Entrar no grupo". É grátis.</small>
 </section>
 </main>
 <div class="bar"><a class="btn" href="https://chat.whatsapp.com/K3AsSo66p4X2SQtMGQ9rfJ">Entrar no grupo do WhatsApp</a></div>
 <script>
 document.querySelectorAll('a[href^="https://chat.whatsapp.com/"]').forEach(function(a){
-  a.addEventListener('click',function(e){
-    e.preventDefault();
-    fbq('track','Lead');
-    setTimeout(function(){window.location.href=a.href},300);
-  });
+  a.addEventListener('click',function(){fbq('track','Lead')});
 });
 </script>
 </body>
